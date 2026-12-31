@@ -1,0 +1,65 @@
+{
+  "check": [
+    {
+      "en": "Switching order",
+      "status": "ok",
+      "windows": [
+        [
+          41.043201675535364,
+          47.03882211393741
+        ],
+        [
+          56.88221183148069,
+          69.5
+        ]
+      ],
+      "x": 43.993198805642706,
+      "rs": 3.8650087455352278
+    },
+    {
+      "en": "Narrow passage",
+      "status": "ok",
+      "windows": [
+        [
+          56.45118940947486,
+          56.5170302889055
+        ]
+      ],
+      "x": 56.51490628878419,
+      "rs": 4.931527253345147
+    },
+    {
+      "en": "Overlapping bands",
+      "status": "target",
+      "windows": [],
+      "x": 53.81527718054644,
+      "rs": 0
+    },
+    {
+      "en": "Too little time",
+      "status": "time",
+      "windows": []
+    },
+    {
+      "en": "Parallel lines",
+      "status": "ok",
+      "windows": [
+        [
+          38.78785683314152,
+          69.5
+        ]
+      ],
+      "x": 38.78785683314244,
+      "rs": 17.76424690546762
+    }
+  ],
+  "tangent": [
+    45,
+    45
+  ],
+  "commonRs": 4.477538878902983,
+  "reversal": 45,
+  "malformed": 26,
+  "cliRejections": 5,
+  "negative": "Report differs from replay"
+}

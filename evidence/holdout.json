@@ -1,0 +1,57 @@
+{
+  "source": "https://www.retentionprediction.org/hplc/database/",
+  "terms": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "credit": "RetentionPrediction.org, Paul Boswell and colleagues. Original retention data. Two entries extracted, restricted to shared concentrations, converted to percent and transposed.",
+  "meanAbsLogError": 0.0607140945625,
+  "maxAbsLogError": 0.09228339749999998,
+  "trials": [
+    {
+      "x": 20,
+      "predictedRs": 0.34188665355020154,
+      "heldOutImpliedRs": 1.3792760063531924,
+      "residuals": [
+        0.0912018255,
+        0.05872542000000003
+      ],
+      "postHoc": 0,
+      "pass": false,
+      "impliedPass": false
+    },
+    {
+      "x": 30,
+      "predictedRs": 2.19574730598209,
+      "heldOutImpliedRs": 2.5407631625672265,
+      "residuals": [
+        0.09228339749999998,
+        0.08218626550000008
+      ],
+      "postHoc": 0,
+      "pass": true,
+      "impliedPass": true
+    },
+    {
+      "x": 40,
+      "predictedRs": 2.363623462989069,
+      "heldOutImpliedRs": 2.2980896471496415,
+      "residuals": [
+        0.05973262549999998,
+        0.05782531499999996
+      ],
+      "postHoc": 0,
+      "pass": true,
+      "impliedPass": true
+    },
+    {
+      "x": 50,
+      "predictedRs": 0.852747713052028,
+      "heldOutImpliedRs": 1.8986455223025365,
+      "residuals": [
+        0.039299065999999994,
+        -0.004458841499999991
+      ],
+      "postHoc": 0,
+      "pass": false,
+      "impliedPass": true
+    }
+  ]
+}

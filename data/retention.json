@@ -1,0 +1,14 @@
+{
+  "title": "Isocratic Retention Database",
+  "source": "https://www.retentionprediction.org/hplc/database/",
+  "file": "https://www.retentionprediction.org/hplc/database/isocratic_database.csv",
+  "sha256": "13887512b15a28ce26454786fe596581cdc6e7239df4b822e1b8b31f02e0a8d1",
+  "credit": "RetentionPrediction.org, Paul Boswell and colleagues. Original retention data. Two entries extracted, restricted to shared concentrations, converted to percent and transposed.",
+  "license": "CC BY-NC-SA 3.0 US",
+  "terms": "https://creativecommons.org/licenses/by-nc-sa/3.0/us/",
+  "pctB": [10,20,30,40,50,60],
+  "log10k": {
+    "35": [1.78823349,1.038831098,0.471832357,0.089400411,-0.173566284,-0.357934847],
+    "126": [1.71734605,1.06492473,0.52995425,0.159356301,-0.095591018,-0.35945602]
+  }
+}

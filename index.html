@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123838">
+<title>EluteWindow · Isocratic LC simulator</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%23123838' width='40' height='40' rx='9'/%3E%3Cpath stroke='%237dedd1' stroke-width='3' fill='none' d='M4 30H9L14 16L18 30H21L26 7L31 30H36'/%3E%3C/svg%3E">
+<link href="./style.css" rel="stylesheet">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<h1><svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#72e2be"/><path fill="none" stroke="#103d3a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" d="M4 28H8Q10 28 13 15Q16 28 18 28H19Q21 28 25 7Q29 28 31 28H34"/></svg>EluteWindow</h1>
+<span class="tag" data-l="tag"></span>
+<button id="guide" data-l="guide"></button>
+<button id="language" lang="zh-Hans">简体中文</button>
+</div>
+</header>
+<main class="wrap">
+<nav aria-label="Data">
+<div class="examples">
+<label for="preset" data-l="examples"></label>
+<select id="preset"></select>
+<button id="reset" data-l="reset"></button>
+</div>
+<div class="files">
+<input type="file" id="import" accept=".json,application/json" hidden>
+<button id="open" data-l="open"></button>
+<button id="json" data-l="json"></button>
+<button id="csv" data-l="csv"></button>
+</div>
+</nav>
+<p id="alert" role="alert"></p>
+<div class="layout">
+<section class="card inputs" aria-labelledby="model">
+<h2 id="model" data-l="model"></h2>
+<div id="fields"></div>
+<div class="row"><h2 data-l="peaks"></h2><button id="addPeak" data-l="add"></button></div>
+<p class="hint" data-l="endpoints"></p>
+<table id="peakTable">
+<thead><tr><th scope="col" data-l="name"></th><th scope="col" id="leftEnd"></th><th scope="col" id="rightEnd"></th><th><span class="sr" data-l="remove"></span></th></tr></thead>
+<tbody></tbody>
+</table>
+<p class="hint" data-l="constraint"></p>
+</section>
+<div class="results">
+<section class="card analysis" aria-labelledby="status">
+<div class="row">
+<h2 id="status" aria-live="polite"></h2>
+<span data-l="units" class="hint"></span>
+</div>
+<div id="windows"></div>
+<div class="legend">
+<span class="rs" data-l="worst"></span><span class="nom" data-l="nominal"></span><span class="threshold" id="threshold"></span><span class="band" data-l="feasible"></span><span class="excluded" data-l="late"></span>
+</div>
+<div id="graph">
+<svg id="plot" role="img" xmlns="http://www.w3.org/2000/svg"></svg>
+<input type="range" id="cursor" step="any">
+</div>
+<div class="selection">
+<div class="row"><h3><label for="cursor" data-l="set"></label> <output id="point" for="cursor"></output></h3><button id="best"></button></div>
+<dl id="stats"></dl>
+</div>
+</section>
+<section class="card trace">
+<div class="row"><h2 data-l="trace"></h2><span id="when"></span></div>
+<div class="compare">
+<button id="nominalTrace" data-l="nominalTrace" aria-pressed="true"></button>
+<button id="worstTrace" data-l="worstTrace" aria-pressed="false"></button>
+</div>
+<svg id="profile"  role="img" xmlns="http://www.w3.org/2000/svg"></svg>
+<p class="hint" id="tracehint"></p>
+<table id="values"><thead><tr><th data-l="name"></th><th data-l="apex"></th><th data-l="range"></th><th data-l="width"></th></tr></thead><tbody></tbody></table>
+</section>
+</div>
+</div>
+</main>
+<footer class="wrap"><p data-l="note"></p><a href="./LICENSE" download="LICENSE.txt">MIT License</a></footer>
+<dialog aria-labelledby="guideTitle">
+<div class="row"><h2 id="guideTitle" data-l="guide"></h2><form method="dialog"><button data-l="close"></button></form></div>
+<div id="help"></div>
+</dialog>
+</body>
+</html>
