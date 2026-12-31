@@ -1,5 +1,7 @@
 # EluteWindow
 
+[Open EluteWindow · 在线体验](https://loaff123.github.io/elutewindow/)
+
 At 44% B the example mixture separates. At 52% two peaks can coincide. By 64% they separate again in the opposite order. EluteWindow finds the continuous settings that keep **every pair** above a chosen resolution while meeting a latest-apex time limit.
 
 It models a single, constant solvent blend in reversed-phase liquid chromatography. Blend error affects every compound together. Retention uncertainty can move each compound independently. The editor shows a concrete combination of these errors that attains the lowest resolution at the selected setting.
